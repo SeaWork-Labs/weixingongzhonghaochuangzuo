@@ -1,0 +1,13 @@
+# 图片压缩（compress_image.py，可选）
+Pillow>=10.0.0
+
+# 素材抓取（URL → Markdown + 本地图片，可选）
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=5.0.0
+
+# 可选：读取 config.yaml（缺失时自动回落到默认值）
+pyyaml>=6.0
+
+# 可选：代码高亮增强（缺失时排版引擎自动降级为纯文本代码块）
+pygments>=2.17.0

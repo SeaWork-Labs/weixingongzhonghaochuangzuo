@@ -1,0 +1,27 @@
+# 统一配置（优先级：环境变量 > 本文件 > 代码默认值）
+# 注意：本 skill 不含发布能力，不保存任何平台凭证。
+
+app:
+  name: "微信公众号创作专家"
+  version: "1.1.0"
+  data_dir: "./output"
+
+typeset:
+  # 页面主题：lapis(商务科技) / forest(知识健康) / ocean(财经深度) / sunset(生活情感) / noir(技术文档)
+  theme: "lapis"
+  # 代码高亮：solarized-light / vscode-dark / github / monokai / one-dark
+  code_theme: "solarized-light"
+
+ingest:
+  threads: 5            # 图片并行下载数（素材抓取为可选功能）
+  max_retries: 3        # 下载失败重试次数
+  retry_delays: [1, 3, 7]  # 指数退避（秒）
+  timeout: 15           # 单张图下载超时（秒）
+
+originality:
+  max_ai_phrase_density: 0.02       # 模板套话密度上限
+  max_paragraph_similarity: 0.62    # 段落自相似度上限
+  max_sentence_length_cv: 0.55      # 句长变异系数上限
+  min_sentence_length_cv: 0.28      # 句长变异系数下限
+  min_citation_density: 0.01        # 来源引用密度下限
+  min_unique_claim_ratio: 0.35      # 信息增量比下限
